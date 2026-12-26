@@ -1,0 +1,449 @@
+/* ===================================
+   CONTACT VIDEO SECTION
+=================================== */
+
+.ir-contact-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: #999;
+    isolation: isolate;
+}
+
+/* ===================================
+   BACKGROUND VIDEO
+=================================== */
+
+.ir-contact-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: -2;
+}
+
+/* ===================================
+   VIDEO OVERLAY
+=================================== */
+
+.ir-contact-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.04);
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ===================================
+   CONTACT CONTENT
+=================================== */
+
+.ir-contact-content {
+    position: absolute;
+
+    top: 34%;
+    left: 10%;
+
+    width: 80%;
+
+    z-index: 2;
+}
+
+/* ===================================
+   FIRST LINE
+=================================== */
+
+.ir-contact-top {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    gap: 15px;
+}
+
+/* ===================================
+   SECOND LINE
+=================================== */
+
+.ir-contact-bottom {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* ===================================
+   TEXT STYLE
+=================================== */
+
+.ir-contact-content span,
+.ir-contact-content a {
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(36px, 4.5vw, 85px);
+
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    letter-spacing: -2px;
+
+    color: #dfff00;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+}
+
+/* ===================================
+   CONNECT LINK HOVER
+=================================== */
+
+.ir-contact-bottom a {
+    transition: opacity 0.3s ease;
+}
+
+.ir-contact-bottom a:hover {
+    opacity: 0.65;
+}
+
+
+
+/* ==================================
+   CONTACT SECTION
+================================== */
+
+.contact-section {
+    width: 100%;
+    background-color: #eeede7;
+    padding: 35px 0;
+    border-bottom: 1px solid #00551c;
+}
+
+/* MAIN CONTAINER */
+
+.contact-container {
+    width: 90%;
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    column-gap: 80px;
+}
+
+/* ==================================
+   LEFT IMAGE
+================================== */
+
+.contact-image-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-image {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ==================================
+   RIGHT CONTACT CONTENT
+================================== */
+
+.contact-content {
+    width: 100%;
+    max-width: 430px;
+    color: #00551c;
+}
+
+/* SMALL TITLE */
+
+.contact-small-title {
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+/* MAIN HEADING */
+
+.contact-heading {
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+/* ADDRESS */
+
+.contact-address {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+/* ==================================
+   CATEGORY BUTTONS
+================================== */
+
+.contact-category {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.contact-category-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 12px;
+
+    border: 1px solid #00551c;
+    background-color: transparent;
+    color: #00551c;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    cursor: default;
+    transition: 0.3s ease;
+}
+
+.contact-category-btn.active {
+    background-color: #00551c;
+    color: #ffffff;
+}
+
+/* ==================================
+   EMAIL BUTTON
+================================== */
+
+.contact-email-btn {
+    width: 100%;
+    max-width: 342px;
+    min-height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    border: 1px solid #00551c;
+    background-color: transparent;
+
+    color: #00551c;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2px;
+
+    padding: 8px 12px;
+    margin-bottom: 8px;
+
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.contact-email-btn:hover {
+    background-color: #00551c;
+    color: #ffffff;
+}
+
+/* ==================================
+   PHONE BUTTON
+================================== */
+
+.contact-phone-btn {
+    width: 100%;
+    max-width: 248px;
+    min-height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    border: 1px solid #00551c;
+    background-color: transparent;
+
+    color: #00551c;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2px;
+
+    padding: 8px 12px;
+
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.contact-phone-btn:hover {
+    background-color: #00551c;
+    color: #ffffff;
+}
+
+/* ==================================
+   TABLET RESPONSIVE
+================================== */
+
+@media (max-width: 1024px) {
+
+    .contact-container {
+        width: 92%;
+        column-gap: 40px;
+    }
+
+    .contact-image {
+        max-width: 500px;
+    }
+
+    .contact-heading {
+        font-size: 30px;
+    }
+
+    .contact-category {
+        gap: 7px;
+    }
+
+    .contact-category-btn {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+}
+
+/* ==================================
+   MOBILE RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .contact-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        row-gap: 45px;
+    }
+
+    .contact-image-box {
+        width: 100%;
+    }
+
+    .contact-image {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .contact-content {
+        max-width: 100%;
+    }
+
+    .contact-small-title {
+        font-size: 14px;
+    }
+
+    .contact-heading {
+        font-size: 32px;
+    }
+
+    .contact-address {
+        font-size: 16px;
+    }
+
+    .contact-category {
+        gap: 8px;
+    }
+
+    .contact-category-btn {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .contact-email-btn {
+        max-width: 100%;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .contact-phone-btn {
+        max-width: 100%;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* ==================================
+   SMALL MOBILE
+================================== */
+
+@media (max-width: 480px) {
+
+    .contact-section {
+        padding: 40px 0;
+    }
+
+    .contact-container {
+        width: 92%;
+        row-gap: 30px;
+    }
+
+    .contact-heading {
+        font-size: 28px;
+    }
+
+    .contact-category {
+        gap: 6px;
+    }
+
+    .contact-category-btn {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .contact-email-btn {
+        letter-spacing: 0.5px;
+    }
+
+    .contact-phone-btn {
+        letter-spacing: 0.5px;
+    }
+
+}

@@ -1,0 +1,614 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #075b2b;
+  --page: #eeefea;
+  --line: #d8c7b7;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page);
+  color: var(--green);
+}
+
+.news-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 74px 4.8% 90px;
+  overflow: hidden;
+}
+
+.section-heading .eyebrow {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.section-heading h1 {
+  font-size: clamp(28px, 2.1vw, 36px);
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: -1.2px;
+}
+
+.progress-track {
+  height: 2px;
+  width: 100%;
+  background: var(--line);
+  margin: 52px 0 57px;
+  position: relative;
+}
+
+.progress-fill {
+  display: block;
+  width: 14.3%;
+  height: 2px;
+  background: var(--green);
+  transition: width .35s ease;
+}
+
+.news-slider {
+  position: relative;
+}
+
+.news-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.news-track {
+  display: flex;
+  gap: clamp(55px, 10vw, 190px);
+  transition: transform .55s cubic-bezier(.2,.7,.2,1);
+  will-change: transform;
+}
+
+.news-card {
+  flex: 0 0 calc((100% - clamp(110px, 20vw, 380px)) / 3);
+  min-width: 0;
+}
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card img {
+  display: block;
+  width: 100%;
+  height: clamp(260px, 21vw, 405px);
+  object-fit: cover;
+  margin-bottom: 28px;
+  background: #d8d5ce;
+}
+
+.news-date {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.news-card h2 {
+  font-size: clamp(17px, 1.15vw, 22px);
+  line-height: 1.06;
+  font-weight: 400;
+  letter-spacing: -.45px;
+  transition: opacity .2s ease;
+}
+
+.news-card h2 span {
+  white-space: nowrap;
+}
+
+.card-link:hover h2 {
+  opacity: .68;
+}
+
+.slider-arrow {
+  position: absolute;
+  z-index: 2;
+  right: 1.7%;
+  top: 38%;
+  width: 62px;
+  height: 62px;
+  border: 0;
+  border-radius: 50%;
+  background: #050505;
+  color: white;
+  font-size: 42px;
+  line-height: 1;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding-bottom: 6px;
+  transition: transform .2s ease, background .2s ease;
+}
+
+.slider-arrow:hover {
+  transform: scale(1.07);
+  background: var(--green);
+}
+
+/* Article page */
+.article-page {
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--green);
+  padding: 34px 5% 80px;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #c9c9c0;
+  margin-bottom: 65px;
+}
+
+.brand {
+  color: var(--green);
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -.8px;
+}
+
+.back-link {
+  color: var(--green);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.article-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.article-date {
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.article-title {
+  max-width: 1000px;
+  font-size: clamp(34px, 5vw, 68px);
+  line-height: .98;
+  letter-spacing: -2px;
+  font-weight: 400;
+  margin-bottom: 38px;
+}
+
+.article-hero {
+  width: 100%;
+  height: min(54vw, 560px);
+  min-height: 260px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 42px;
+}
+
+.article-copy {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 19px;
+  line-height: 1.65;
+  color: #174d2d;
+}
+
+.article-copy p {
+  margin-bottom: 22px;
+}
+
+.article-copy h2 {
+  font-size: 30px;
+  font-weight: 400;
+  margin: 36px 0 16px;
+}
+
+.other-news {
+  border-top: 1px solid #c9c9c0;
+  margin: 70px auto 0;
+  padding-top: 28px;
+  max-width: 1120px;
+}
+
+.other-news h2 {
+  font-size: 26px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.other-news a {
+  color: var(--green);
+  display: inline-block;
+  margin: 0 25px 12px 0;
+}
+/* ===================================
+   INFINITE ROOTS CAREER SECTION
+=================================== */
+
+.ir-career-section {
+  width: 100%;
+  background: #ffffff;
+  color: #00540e;
+  padding: 30px 0 100px;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+.ir-career-section * {
+  box-sizing: border-box;
+}
+
+/* ===================================
+   MARQUEE ANIMATION
+=================================== */
+
+.ir-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 0 0 35px;
+}
+
+.ir-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: irMarqueeMove 22s linear infinite;
+}
+
+.ir-marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 35px;
+  padding-right: 35px;
+}
+
+.ir-marquee-group span {
+  font-size: 16px;
+  font-weight: 400;
+  color: #00540e;
+  white-space: nowrap;
+}
+
+.ir-marquee-group a {
+  text-decoration: none;
+  border: 1px solid #00540e;
+  border-radius: 30px;
+  padding: 5px 16px;
+  color: #00540e;
+  font-size: 16px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.ir-marquee-group a:hover {
+  background: #00540e;
+  color: #ffffff;
+}
+
+/* Right to Left Animation */
+
+@keyframes irMarqueeMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause on Hover */
+
+.ir-marquee:hover .ir-marquee-track {
+  animation-play-state: paused;
+}
+
+/* ===================================
+   MAIN HEADING
+=================================== */
+
+.ir-heading {
+  width: 100%;
+  max-width: 1100px;
+  margin: 35px auto 0;
+  padding: 0 20px;
+}
+
+.ir-heading h2 {
+  font-size: clamp(40px, 5.5vw, 82px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -3px;
+  color: #00540e;
+  margin: 0 0 35px;
+  text-align: center;
+}
+
+.ir-heading-line {
+  width: 100%;
+  height: 2px;
+  background: #00540e;
+}
+
+/* ===================================
+   CAREER CONTENT
+=================================== */
+
+.ir-career-content {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30% 40% 30%;
+  align-items: start;
+  width: 100%;
+  max-width: 1650px;
+  min-height: 650px;
+  margin: 25px auto 0;
+  padding: 0 5%;
+}
+
+/* ===================================
+   LEFT CONTENT
+=================================== */
+
+.ir-left-content {
+  position: relative;
+  min-height: 600px;
+  z-index: 2;
+}
+
+.ir-left-content h3 {
+  font-size: clamp(50px, 5vw, 80px);
+  font-weight: 400;
+  letter-spacing: -3px;
+  line-height: 1;
+  color: #00540e;
+  margin: 65px 0 0;
+  text-align: right;
+}
+
+.ir-career-description {
+  position: absolute;
+  top: 300px;
+  left: 0;
+  width: 100%;
+}
+
+.ir-career-description p {
+  color: #00540e;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+
+.ir-career-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-width: 240px;
+  padding: 9px 20px;
+  border: 1px solid #00540e;
+  text-decoration: none;
+  color: #00540e;
+  font-size: 14px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.ir-career-btn:hover {
+  background: #00540e;
+  color: #ffffff;
+}
+
+/* ===================================
+   CENTER IMAGE
+=================================== */
+
+.ir-center-image {
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.ir-center-image img {
+  display: block;
+  width: 125%;
+  max-width: none;
+  height: auto;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ===================================
+   RIGHT CONTENT
+=================================== */
+
+.ir-right-content {
+  position: relative;
+  min-height: 600px;
+  z-index: 2;
+}
+
+.ir-right-content h3 {
+  color: #00540e;
+  font-size: clamp(50px, 5vw, 80px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 0;
+}
+
+.ir-right-content h3:first-child {
+  margin-top: 290px;
+}
+
+.ir-right-content h3:last-child {
+  margin-top: 145px;
+}
+
+/* ===================================
+   TABLET RESPONSIVE
+=================================== */
+
+@media (max-width: 1024px) {
+
+  .ir-career-content {
+    grid-template-columns: 28% 44% 28%;
+    padding: 0 3%;
+  }
+
+  .ir-left-content h3,
+  .ir-right-content h3 {
+    font-size: 55px;
+  }
+
+  .ir-career-description p {
+    font-size: 14px;
+  }
+
+  .ir-career-btn {
+    min-width: 190px;
+    font-size: 12px;
+  }
+}
+
+/* ===================================
+   MOBILE RESPONSIVE
+=================================== */
+
+@media (max-width: 767px) {
+
+  .ir-career-section {
+    padding: 20px 0 60px;
+  }
+
+  .ir-marquee {
+    padding-bottom: 25px;
+  }
+
+  .ir-marquee-track {
+    animation-duration: 18s;
+  }
+
+  .ir-heading {
+    margin-top: 30px;
+    padding: 0 20px;
+  }
+
+  .ir-heading h2 {
+    font-size: 42px;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    text-align: left;
+  }
+
+  .ir-career-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px;
+    min-height: auto;
+  }
+
+  .ir-left-content {
+    display: contents;
+  }
+
+  .ir-left-content h3 {
+    order: 1;
+    align-self: flex-start;
+    margin: 30px 0 0;
+    font-size: 60px;
+  }
+
+  .ir-center-image {
+    order: 2;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .ir-center-image img {
+    width: 110%;
+  }
+
+  .ir-right-content {
+    order: 3;
+    align-self: flex-end;
+    min-height: auto;
+    text-align: right;
+  }
+
+  .ir-right-content h3 {
+    font-size: 58px;
+  }
+
+  .ir-right-content h3:first-child {
+    margin-top: 0;
+  }
+
+  .ir-right-content h3:last-child {
+    margin-top: 15px;
+  }
+
+  .ir-career-description {
+    position: static;
+    order: 4;
+    margin-top: 35px;
+  }
+
+  .ir-career-description p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .ir-career-btn {
+    min-width: 240px;
+    font-size: 14px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .ir-marquee-track {
+    animation: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .news-section { padding: 52px 5% 70px; }
+  .progress-track { margin: 38px 0 38px; }
+  .news-track { gap: 34px; }
+  .news-card { flex-basis: calc((100% - 34px) / 2); }
+  .news-card img { height: 300px; }
+  .slider-arrow { right: 2%; width: 54px; height: 54px; top: 34%; }
+}
+
+@media (max-width: 600px) {
+  .news-section { padding: 42px 20px 60px; }
+  .section-heading h1 { font-size: 30px; }
+  .progress-track { margin: 32px 0 30px; }
+  .news-track { gap: 20px; }
+  .news-card { flex-basis: 86%; }
+  .news-card img { height: 300px; margin-bottom: 20px; }
+  .news-card h2 { font-size: 20px; }
+  .slider-arrow { width: 48px; height: 48px; font-size: 34px; right: 12px; top: 31%; }
+  .article-page { padding: 22px 20px 55px; }
+  .site-nav { margin-bottom: 42px; }
+  .article-title { letter-spacing: -1px; }
+  .article-copy { font-size: 17px; }
+}
